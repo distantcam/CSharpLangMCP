@@ -14,7 +14,7 @@
     <PackageVersion Include="TUnit" Version="1.86.0" />
   </ItemGroup>
   <ItemGroup>
-    <GlobalPackageReference Include="Roslynator.Analyzers" Version="5.0.1" />
+    <GlobalPackageReference Include="Roslynator.Analyzers" Version="5.1.0" />
     <GlobalPackageReference Include="Roslynator.Formatting.Analyzers" Version="5.0.1" />
   </ItemGroup>
 </Project>
